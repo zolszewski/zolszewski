@@ -7,7 +7,7 @@
       <p>Driven by interdisciplinary exchanges bridging the humanities, social sciences, and emerging technologies—particularly how data systems, NLP, and AI shape knowledge sharing and society.</p>
     </td>
     <td width="35%" align="center" valign="top">
-      <img width="260" height="380" alt="VID_20261207_215154720-ezgif com-crop" src="https://github.com/user-attachments/assets/9d010d22-643b-41da-b389-1dcfba705364" style="transform: rotate(180deg);" />
+      <img width="260" height="380" alt="VID_20261207_215154720-ezgif com-rotate" src="https://github.com/user-attachments/assets/a0fd0077-c35c-4b18-a2b7-e70355bf352f" />
     </td>
   </tr>
 </table>
