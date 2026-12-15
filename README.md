@@ -1,6 +1,6 @@
 
 
-<img width="460" height="580" alt="VID_20261207_215154720-ezgif com-crop" src="https://github.com/user-attachments/assets/9d010d22-643b-41da-b389-1dcfba705364" />
+<img width="260" height="380" alt="VID_20261207_215154720-ezgif com-crop" src="https://github.com/user-attachments/assets/9d010d22-643b-41da-b389-1dcfba705364" />
 
 
 
