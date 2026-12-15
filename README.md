@@ -1,3 +1,10 @@
+
+
+https://github.com/user-attachments/assets/5b83633c-4a38-4e55-a54b-836637e2ec8f
+
+
+
+
 ## Software & Data Engineer
 *Passionate about Literature, History, and Linguistics. Theater and music enthusiast.*
 
