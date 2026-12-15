@@ -1,7 +1,6 @@
 
 
-https://github.com/user-attachments/assets/5b83633c-4a38-4e55-a54b-836637e2ec8f
-
+<img width="460" height="580" alt="VID_20261207_215154720-ezgif com-crop" src="https://github.com/user-attachments/assets/9d010d22-643b-41da-b389-1dcfba705364" />
 
 
 
