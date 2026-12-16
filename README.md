@@ -2,7 +2,7 @@
   <tr>
     <td valign="top">
       <h2>Software &amp; Data Engineer</h2>
-      <p><em>Passionate about Literature, History, and Linguistics. Theater and music enthgiusiast.</em></p>
+      <p><em>Passionate about Literature, History, and Linguistics. Theater and music enthiusiast.</em></p>
       <p>Currently developing <strong><a href="https://www.openscholar.live">OpenScholar</a></strong>, a digital publishing platform dedicated to student academic research in Central European Studies (in partnership with the Central European Faculty of Sorbonne University). The platform streamlines the writing, peer-review and visibility of student experience while providing a collaborative space for academic dialogue.</p>
       <p>Driven by interdisciplinary exchanges bridging the humanities, social sciences, and emerging technologies—particularly how data systems, NLP, and AI shape knowledge sharing and society.</p>
     </td>
